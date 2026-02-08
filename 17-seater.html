@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>17 Seater GN Intercity Travels | Luxury Traveller on Rent</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f4f7fa;color:#333}
+
+/* HEADER */
+header{
+  background:#fff;
+  padding:15px 5%;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  box-shadow:0 2px 15px rgba(0,0,0,.08)
+}
+header img{height:60px}
+header h1{font-size:22px;color:#0f2c59}
+
+/* GALLERY */
+.top-gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:10px;
+  padding:30px 5%;
+  background:#fff
+}
+.top-gallery img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:12px
+}
+
+/* CONTENT */
+.container{
+  max-width:1100px;
+  margin:40px auto;
+  padding:0 5%
+}
+.container h2{color:#0f2c59;margin-bottom:10px}
+.desc{color:#555;margin-bottom:30px}
+
+/* INFO */
+.info-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  margin-bottom:40px
+}
+.info-box{
+  background:#fff;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,.06);
+  text-align:center
+}
+.info-box i{font-size:28px;color:#ff6b00;margin-bottom:10px}
+.info-box p{font-weight:600}
+
+/* FEATURES */
+.features{
+  background:#fff;
+  padding:30px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,.06);
+  margin-bottom:40px
+}
+.features ul{
+  list-style:none;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:10px
+}
+.features ul li::before{content:"✔ ";color:#25d366}
+
+/* RATE */
+.rate-table{
+  width:100%;
+  border-collapse:collapse;
+  background:#fff;
+  margin-bottom:40px
+}
+.rate-table th,.rate-table td{
+  padding:12px;
+  border:1px solid #eee;
+  text-align:center
+}
+.rate-table th{background:#0f2c59;color:#fff}
+
+/* ACTION */
+.action{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  margin-bottom:40px
+}
+.action a{
+  padding:14px 30px;
+  border-radius:40px;
+  text-decoration:none;
+  color:#fff;
+  font-weight:600
+}
+.btn-call{background:#0f2c59}
+.btn-wa{background:#25d366}
+
+/* FOOTER */
+footer{background:#061a3a;color:#aaa;text-align:center;padding:30px}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png">
+  <h1>GN Intercity Travels</h1>
+</header>
+
+<section class="top-gallery">
+  <img src="17seater.jpg">
+  <img src="gallery2.jpg">
+  <img src="gallery3.jpg">
+</section>
+
+<div class="container">
+  <h2>17 Seater GN Intercity Travels on Rent</h2>
+  <p class="desc">
+    GN Intercity Travels provides 17 seater luxury traveller vehicles ideal for
+    family trips, religious tours and small group travel.
+  </p>
+
+  <div class="info-grid">
+    <div class="info-box"><i class="fa fa-users"></i><p>17 + Driver</p></div>
+    <div class="info-box"><i class="fa fa-chair"></i><p>Pushback Seats</p></div>
+    <div class="info-box"><i class="fa fa-snowflake"></i><p>Fully AC</p></div>
+    <div class="info-box"><i class="fa fa-briefcase"></i><p>Family Tours</p></div>
+  </div>
+
+  <div class="features">
+    <h3>Key Features</h3>
+    <ul>
+      <li>Luxury interiors</li>
+      <li>Comfortable seating</li>
+      <li>Experienced drivers</li>
+      <li>Music system</li>
+    </ul>
+  </div>
+
+  <table class="rate-table">
+    <tr><th>Trip</th><th>Rate</th><th>Min</th></tr>
+    <tr><td>Local</td><td>₹6,500</td><td>8 Hrs</td></tr>
+    <tr><td>Outstation</td><td>₹25 / Km</td><td>250 Km</td></tr>
+  </table>
+
+  <div class="action">
+    <a href="tel:919192029860" class="btn-call">Call Now</a>
+    <a href="https://wa.me/919192029860" class="btn-wa">WhatsApp</a>
+  </div>
+</div>
+
+<footer>© 2026 GN Intercity Travels</footer>
+
+</body>
+</html>

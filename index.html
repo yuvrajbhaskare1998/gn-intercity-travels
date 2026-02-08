@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GN Intercity Travels | Premium Mini Traveller Booking</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+:root{
+  --primary:#0f2c59;
+  --accent:#ff6b00;
+  --accent-gradient:linear-gradient(135deg,#ff6b00,#ff9500);
+  --bg-light:#f4f7fa;
+  --glass:rgba(255,255,255,.95);
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:var(--bg-light);color:#333;overflow-x:hidden}
+
+/* HEADER */
+header{
+  position:sticky;top:0;z-index:1000;
+  background:rgba(255,255,255,.95);
+  padding:15px 5%;
+  display:flex;justify-content:space-between;align-items:center;
+  box-shadow:0 2px 15px rgba(0,0,0,.05)
+}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{height:70px}
+.logo span{font-size:24px;font-weight:700;color:var(--primary)}
+nav a{text-decoration:none;color:#333;margin-left:20px;font-weight:500}
+.nav-btn{background:var(--primary);color:#fff!important;padding:10px 20px;border-radius:40px}
+
+/* HERO */
+.hero{
+  background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),url("traveller.jpg") center/cover no-repeat fixed;
+  padding:120px 5%;min-height:85vh;display:flex;align-items:center
+}
+.hero-wrap{
+  max-width:1200px;margin:auto;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center
+}
+.hero-text h1{font-size:48px;color:#fff;line-height:1.2}
+.hero-text h1 span{color:var(--accent)}
+.hero-text p{color:#eee;font-size:18px;margin-top:20px}
+
+/* BOOKING */
+.booking-card{
+  background:var(--glass);padding:30px;border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,.2)
+}
+.tabs{display:flex;background:#eee;border-radius:10px;margin-bottom:20px;padding:5px}
+.tabs div{flex:1;text-align:center;padding:10px;font-weight:600;border-radius:8px}
+.tabs .active{background:#fff;color:var(--accent)}
+.input-group{margin-bottom:15px}
+.input-group label{font-size:13px;font-weight:600}
+.input-field{position:relative}
+.input-field i{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--accent)}
+.input-field input{
+  width:100%;padding:12px 12px 12px 35px;
+  border:1px solid #ddd;border-radius:10px
+}
+
+/* COMMON SECTION */
+.section{padding:80px 5%;text-align:center}
+.section h2{font-size:32px;color:var(--primary);margin-bottom:40px}
+.section h2 span{color:var(--accent)}
+
+/* WHY SLIDER */
+.slider-wrap{overflow:hidden}
+.auto-slider{display:flex;gap:20px;animation:scroll 40s linear infinite}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.why-card{
+  background:#fff;padding:20px 30px;border-radius:15px;
+  min-width:250px;font-weight:600;box-shadow:0 5px 15px rgba(0,0,0,.05)
+}
+
+/* GALLERY */
+.gallery-img{
+  width:350px;height:240px;object-fit:cover;
+  border-radius:15px;transition:.4s
+}
+
+/* AWARDS */
+.awards{background:var(--primary);color:#fff}
+.awards h2{color:#fff}
+.award-img{
+  width:280px;height:180px;object-fit:contain;
+  background:#fff;padding:15px;border-radius:15px
+}
+
+/* ROUTES */
+.area-list{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.area-list a{
+  text-decoration:none;padding:10px 20px;
+  border:1px solid var(--accent);
+  border-radius:50px;color:var(--primary)
+}
+
+/* FLEET (NEW) */
+.fleet-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;margin-top:30px
+}
+.fleet-card{
+  background:#fff;border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  overflow:hidden
+}
+.fleet-card img{width:100%;height:180px;object-fit:cover}
+.fleet-content{padding:18px;text-align:left}
+.fleet-content h3{font-size:18px;margin-bottom:10px}
+.fleet-content ul{list-style:none;font-size:14px}
+.fleet-content ul li{display:flex;justify-content:space-between;margin-bottom:6px}
+.fleet-price{font-weight:700;color:var(--primary);margin-top:10px}
+.fleet-actions{display:flex;gap:10px;margin-top:15px}
+.fleet-actions a{
+  flex:1;text-align:center;padding:10px;
+  border-radius:30px;font-size:13px;
+  text-decoration:none;font-weight:600;color:#fff
+}
+.btn-enquiry{background:#333}
+.btn-details{background:var(--accent)}
+
+/* FOOTER */
+footer{background:#061a3a;color:#aaa;padding:50px 5%;text-align:center}
+.whatsapp-btn{
+  position:fixed;bottom:20px;right:20px;
+  background:#25d366;color:#fff;
+  width:60px;height:60px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;font-size:30px
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .hero-wrap{grid-template-columns:1fr;text-align:center}
+  nav{display:none}
+}
+</style>
+</head>
+
+<body onload="askLocationPermission()">
+
+<header>
+  <div class="logo">
+    <img src="logo.png">
+    <span>GN Intercity Travels</span>
+  </div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+    <a href="#" class="nav-btn">Agent Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-wrap">
+    <div class="hero-text">
+      <h1>Book <span>Mini Traveller</span><br>for Your Next Trip</h1>
+      <p>Luxury interiors, professional drivers, and unbeatable prices.</p>
+    </div>
+    <form class="booking-card" id="bookingForm" action="save-booking.php" method="POST">
+  <div class="tabs">
+    <div class="active">One Way</div>
+    <div>Round Trip</div>
+  </div>
+      <div class="input-group">
+        <label>Date of Journey</label>
+        <div class="input-field"><i class="fa fa-calendar"></i><input type="date" name="journey_date" required>
+</div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+        <div class="input-group">
+          <label>From</label>
+          <div class="input-field"><i class="fa fa-location-dot"></i><input name="from_city" placeholder="Indore" required>
+</div>
+        </div>
+        <div class="input-group">
+          <label>To</label>
+          <div class="input-field"><i class="fa fa-map-pin"></i><input name="to_city" placeholder="Bhopal" required>
+</div>
+        </div>
+      </div>
+        <button type="submit" id="bookBtn" style="width:100%;margin-top:10px;padding:15px;background:var(--accent-gradient);border:none;color:#fff;border-radius:10px;font-weight:700">
+    Check Availability
+  </button>
+</form>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Why <span>Book With Us?</span></h2>
+  <div class="slider-wrap">
+    <div class="auto-slider">
+      <div class="why-card">Fully Air Conditioned</div>
+      <div class="why-card">Luxury Pushback Seats</div>
+      <div class="why-card">GPS Enabled Safety</div>
+      <div class="why-card">Experienced Drivers</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:#fff">
+  <h2>Our <span>Luxury Fleet</span> Gallery</h2>
+  <div class="slider-wrap">
+    <div class="auto-slider">
+      <img src="gallery1.jpg" class="gallery-img">
+      <img src="gallery2.jpg" class="gallery-img">
+      <img src="gallery3.jpg" class="gallery-img">
+      <img src="gallery4.jpg" class="gallery-img">
+    </div>
+  </div>
+</section>
+
+<section class="section awards">
+  <h2>Our <span>Achievements</span> & Awards</h2>
+  <div class="slider-wrap">
+    <div class="auto-slider">
+      <img src="award1.jpg" class="award-img">
+      <img src="award2.jpg" class="award-img">
+      <img src="award3.jpg" class="award-img">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Popular <span>Routes & Areas</span></h2>
+  <div class="area-list">
+    <a href="#">Indore to Bhopal</a>
+    <a href="#">Indore to Ujjain</a>
+    <a href="#">Delhi to Manali</a>
+    <a href="#">Mumbai to Goa</a>
+  </div>
+</section>
+
+<<section class="section" id="fleetSection" style="background:#fff;display:none">
+  <h2>Our <span>GN Intercity Travels</span> Fleet</h2>
+  <p>Premium 17, 20 & 26 seater traveller vehicles.</p>
+
+  <div class="fleet-grid">
+    <div class="fleet-card">
+      <img src="17seater.jpg">
+      <div class="fleet-content">
+        <h3>17 Seater GN Intercity Travels</h3>
+        <ul>
+          <li><span>Capacity</span><span>17 + Driver</span></li>
+          <li><span>Ideal For</span><span>Family Tours</span></li>
+        </ul>
+        <div class="fleet-price">₹26 / km</div>
+        <div class="fleet-actions">
+          <a href="#" class="btn-enquiry">Enquiry Now</a>
+          <a href="17-seater.html" class="btn-details">Get Details</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="fleet-card">
+      <img src="20seater.jpg">
+      <div class="fleet-content">
+        <h3>20 Seater GN Intercity Travels</h3>
+        <ul>
+          <li><span>Capacity</span><span>20 + Driver</span></li>
+          <li><span>Ideal For</span><span>Group Travel</span></li>
+        </ul>
+        <div class="fleet-price">₹28 / km</div>
+        <div class="fleet-actions">
+          <a href="#" class="btn-enquiry">Enquiry Now</a>
+         <a href="20-seater.html" class="btn-details">Get Details</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="fleet-card">
+      <img src="26seater.jpg">
+      <div class="fleet-content">
+        <h3>26 Seater GN Intercity Travels</h3>
+        <ul>
+          <li><span>Capacity</span><span>26 + Driver</span></li>
+          <li><span>Ideal For</span><span>Corporate & Events</span></li>
+        </ul>
+        <div class="fleet-price">₹30 / km</div>
+        <div class="fleet-actions">
+          <a href="#" class="btn-enquiry">Enquiry Now</a>
+          <a href="26-seater.html" class="btn-details">Get Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section">
+<h2>Happy <span>Customers</span></h2>
+
+<div class="fleet-grid">
+  <div class="fleet-card"><p>"Best traveller service"<br><b>- Rahul, Indore</b></p></div>
+  <div class="fleet-card"><p>"Clean & comfortable"<br><b>- Neha, Bhopal</b></p></div>
+  <div class="fleet-card"><p>"Driver very polite"<br><b>- Aman, Delhi</b></p></div>
+</div>
+</section>
+<section class="section" style="background:#fff">
+<h2>FAQs</h2>
+
+<p><b>Driver included?</b> Yes</p>
+<p><b>AC available?</b> Yes</p>
+<p><b>Minimum KM?</b> 250 KM/day</p>
+</section>
+<!-- MOBILE NUMBER POPUP -->
+<div id="mobilePopup" style="display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.6);z-index:9999;align-items:center;justify-content:center">
+
+  <div style="background:#fff;padding:25px;border-radius:15px;width:90%;max-width:350px;text-align:center">
+    <h3 style="margin-bottom:15px">Enter Mobile Number</h3>
+
+    <input type="tel" id="mobileNumber" placeholder="10 digit mobile number"
+    style="width:100%;padding:12px;border:1px solid #ccc;border-radius:8px;margin-bottom:15px">
+
+    <button onclick="sendOTP()"
+    style="width:100%;padding:12px;background:#ff6b00;border:none;color:#fff;border-radius:8px;font-weight:600">
+      Send OTP
+    </button>
+	<!-- OTP BOX -->
+<div id="otpBox" style="display:none;margin-top:15px">
+
+  <input type="text" id="otpInput" placeholder="Enter OTP"
+  style="width:100%;padding:12px;border:1px solid #ccc;border-radius:8px;margin-bottom:10px">
+
+  <button onclick="verifyOTP()"
+  style="width:100%;padding:12px;background:#0f2c59;border:none;color:#fff;border-radius:8px;font-weight:600">
+    Verify OTP
+  </button>
+
+</div>
+
+  </div>
+
+</div>
+
+<<footer>
+<h3 style="color:#fff">GN Intercity Travels</h3>
+<p>📍 Indore, Madhya Pradesh</p>
+<p>📞 +91 91920 29860</p>
+<p>✉️ booking@gnintercitytravels.com</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<a href="https://wa.me/919192029860" class="whatsapp-btn">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+<script>
+function getDistance(from,to){
+  if(from==="Indore" && to==="Bhopal") return 195;
+  if(from==="Indore" && to==="Ujjain") return 55;
+  return 250;
+}
+
+document.getElementById("bookingForm").addEventListener("submit", function(){
+  const from = document.querySelector('[name="from_city"]').value;
+  const to   = document.querySelector('[name="to_city"]').value;
+
+  const rate = 26; // 17 seater
+  const km = getDistance(from,to);
+  const total = km * rate;
+
+  
+  );
+});
+</script>
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e){
+  e.preventDefault(); // page reload rokna
+
+  document.getElementById("mobilePopup").style.display = "flex";
+});
+
+function sendOTP(){
+  const mobile = document.getElementById("mobileNumber").value;
+
+  if(mobile.length !== 10){
+    alert("Please enter valid 10 digit mobile number");
+    return;
+  }
+
+  alert("OTP sent to " + mobile + "\n(Use 123456)");
+
+  // OTP box show karo
+  document.getElementById("otpBox").style.display = "block";
+}
+function verifyOTP(){
+  const otp = document.getElementById("otpInput").value;
+
+  if(otp === "123456"){
+    alert("OTP Verified Successfully ✅");
+
+    // popup band
+    document.getElementById("mobilePopup").style.display = "none";
+
+  } else {
+    alert("Invalid OTP ❌");
+  }
+}
+
+</script>
+
+<script>
+function askLocationPermission() {
+
+  // Check: browser location support karta hai ya nahi
+  if (!navigator.geolocation) {
+    alert("Your browser does not support location");
+    return;
+  }
+
+  // Browser se location maangna
+  navigator.geolocation.getCurrentPosition(
+
+    // ✅ User ne ALLOW kiya
+    function(position) {
+      var latitude = position.coords.latitude;
+      var longitude = position.coords.longitude;
+
+      console.log("Latitude:", latitude);
+      console.log("Longitude:", longitude);
+
+      // Future use ke liye save
+      localStorage.setItem("userLatitude", latitude);
+      localStorage.setItem("userLongitude", longitude);
+    },
+
+    // ❌ User ne DENY kiya
+    function(error) {
+      console.log("User denied location permission");
+    }
+
+  );
+}
+</script>
+
+</body>
+</html>
